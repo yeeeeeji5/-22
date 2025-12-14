@@ -1,0 +1,7 @@
+{
+  "name": "Korean History Tutor AI",
+  "description": "A real-time, voice-interactive Korean History tutor powered by Gemini Live API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
